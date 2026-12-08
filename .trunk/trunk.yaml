@@ -27,9 +27,9 @@ lint:
     - markdownlint@0.50.1
     - taplo@0.10.0
     - actionlint@1.7.12
-    - checkov@3.4.12
+    - checkov@3.4.14
     - git-diff-check
-    - prettier@3.10.1
+    - prettier@3.10.2
     - yamllint@1.38.0
   definitions:
     - name: markdownlint
@@ -53,8 +53,8 @@ tools:
     - awscli@1.46.3
     - action-validator@0.9.0
     - act@0.2.99
-    - shellcheck@0.11.0
-    - hadolint@2.15.1
+    - shellcheck@0.12.0
+    - hadolint@2.16.1
     - svgo@4.1.0
     - tofu@1.13.9
     - trunk-toolbox@0.7.0
